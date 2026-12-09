@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "D:\\Repos\\PixelSmith\\PixelSmith\\vendor\\imgui\\bin-int\\Debug-windows-x86_64\\ImGui\\imgui.obj",
+            "outputs": [
+                "D:\\Repos\\PixelSmith\\PixelSmith\\vendor\\imgui\\bin-int\\Debug-windows-x86_64\\ImGui\\imgui.cpp.obj.dt.module.json",
+                "D:\\Repos\\PixelSmith\\PixelSmith\\vendor\\imgui\\bin-int\\Debug-windows-x86_64\\ImGui\\imgui.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
